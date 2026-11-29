@@ -4,10 +4,8 @@ window.OFERTAS = {
   items: [
     {"id": "A-B0F7WVV48X", "name": "Invicta", "cat": "H", "brand": "Invicta", "price": 54000, "antes": 275500, "off": 80, "img": "https://m.media-amazon.com/images/I/71iD-u7VkLL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B00075U5IA", "name": "Invicta Pro Diver", "cat": "H", "brand": "Invicta", "price": 69000, "antes": 275500, "off": 75, "img": "https://m.media-amazon.com/images/I/71JLaXDY0NL._AC_SL600_.jpg", "eta": "15 a 20 días"},
-    {"id": "A-B0D4RMG73H", "name": "Invicta Specialty 47470 Dama", "cat": "D", "brand": "Invicta", "price": 60000, "antes": 226000, "off": 73, "img": "https://m.media-amazon.com/images/I/718-ftrfHjL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B0CK2GZZ8D", "name": "Invicta Speedway", "cat": "H", "brand": "Invicta", "price": 57000, "antes": 211000, "off": 73, "img": "https://m.media-amazon.com/images/I/71OH13HbWZL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B07RD81XJS", "name": "Invicta Pro Diver", "cat": "H", "brand": "Invicta", "price": 62000, "antes": 211000, "off": 71, "img": "https://m.media-amazon.com/images/I/71JeCqxixYL._AC_SL600_.jpg", "eta": "15 a 20 días"},
-    {"id": "A-B003KRP0P0", "name": "Invicta Pro Diver", "cat": "H", "brand": "Invicta", "price": 67000, "antes": 196500, "off": 66, "img": "https://m.media-amazon.com/images/I/81tolZ18lTL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B0786BWLFN", "name": "Casio V005D-7B Dama", "cat": "D", "brand": "Casio", "price": 50000, "antes": 105500, "off": 53, "img": "https://m.media-amazon.com/images/I/51ZOi+DG+dL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B0FLRHQXRG", "name": "Bulova Classic Mini 96P260 Diamante", "cat": "D", "brand": "Bulova", "price": 134000, "antes": 249500, "off": 46, "img": "https://m.media-amazon.com/images/I/61gvM7hFDvL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B08CV6S6JZ", "name": "Bulova Sutton 97D123 Diamante", "cat": "H", "brand": "Bulova", "price": 179000, "antes": 321000, "off": 44, "img": "https://m.media-amazon.com/images/I/71Dxd+FpqPL._AC_SL600_.jpg", "eta": "15 a 20 días"},
