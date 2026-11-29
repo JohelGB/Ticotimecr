@@ -1,20 +1,20 @@
 # Fotos para relojes de la tienda que no se encuentran solos.
 # Una línea por reloj:  <ref> <url de la foto>   o   <ref> <número/SKU Invicta>
 # Para reemplazar una foto que ya existe, poné "!" antes de la ref:  !543 https://...
-543 49012
-546 https://s.turbifycdn.com/aah/yhst-92803816272180/invicta-21865-pro-diver-mens-automatic-watch-21.jpg
-551 0073
-552 https://www.casio.com/content/dam/casio/product-info/locales/us/en/timepiece/product/watch/A/AE/AE1/ae-1500whx-1av/assets/AE-1500WHX-1AV.png
-553 https://m.media-amazon.com/images/I/61WfbAKTFDL.jpg
+542 49012
+545 https://s.turbifycdn.com/aah/yhst-92803816272180/invicta-21865-pro-diver-mens-automatic-watch-21.jpg
+550 0073
+554 https://www.casio.com/content/dam/casio/product-info/locales/us/en/timepiece/product/watch/A/AE/AE1/ae-1500whx-1av/assets/AE-1500WHX-1AV.png
+552 https://m.media-amazon.com/images/I/61WfbAKTFDL.jpg
 554 https://www.casio.com/content/dam/casio/product-info/locales/us/en/timepiece/product/watch/A/AE/AE1/ae-1500whx-3av/assets/AE-1500WHX-3AV.png
 555 https://www.casio.com/content/dam/casio/product-info/locales/us/en/timepiece/product/watch/A/AE/AE1/ae-1500wh-2av/assets/AE-1500WH-2AV.png
-583 8928
-584 23388
-585 0069
-600 22604
-594 69743
-595 70920
-610 70923
-611 48117
+582 8928
+583 23388
+584 0069
+599 22604
+593 69743
+594 70920
+609 70923
+610 48117
 565 https://www.casio.com/content/dam/casio/product-info/locales/us/en/timepiece/product/watch/G/GB/GBD/gbd-200-7/assets/GBD-200-7.png
-599 51805
+598 51805
