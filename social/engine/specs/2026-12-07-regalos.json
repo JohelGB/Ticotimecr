@@ -1,0 +1,11 @@
+{
+ "titulo": "Regalos que brillan",
+ "sub": "dorados desde ₡36.000",
+ "voz_intro": "¿Querés un regalo de Navidad que brille? Aquí tenés cuatro relojes dorados, desde treinta y seis mil colones.",
+ "items": [
+  {"ref": "472", "name": "Invicta Speedway Multifunción 46855", "price": 36000, "oferta": null, "say": "Opción uno: Invicta Speedway multifunción, todo dorado, a treinta y seis mil."},
+  {"ref": "583", "name": "Invicta Pro Diver 23388 Dorado y Azul", "price": 49900, "oferta": null, "say": "Opción dos: Invicta Pro Diver dorado con esfera azul, a cuarenta y nueve mil novecientos."},
+  {"ref": "609", "name": "Invicta Specialty 70923 Cronógrafo Dorado y Turquesa", "price": 50000, "oferta": null, "say": "Opción tres: Invicta Specialty cronógrafo, dorado con esfera turquesa, a cincuenta mil."},
+  {"ref": "598", "name": "Invicta Celestial Exorbis 51805 Mundo", "price": 50000, "oferta": null, "say": "Opción cuatro: Invicta Exorbis, con el planeta Tierra en la esfera, a cincuenta mil."}
+ ]
+}
