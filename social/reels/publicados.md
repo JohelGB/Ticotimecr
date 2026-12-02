@@ -34,3 +34,4 @@
 | 2026-12-05 | 12:30 | 594 | Invicta Pro Diver Radialum 69743 Automático Dorado (navidad) | reel-2026-12-05-594.mp4 |
 | 2026-12-06 | 18:00 | 545 | Invicta Pro Diver Grand Diver 21865 Azul (navidad) | reel-2026-12-06-545.mp4 |
 | 2026-12-07 | 19:00 | REGALOS | Regalos que brillan · dorados: 472, 583, 609, 598 | reel-2026-12-07-regalos.mp4 |
+| 2026-12-08 | 12:30 | 464 | Invicta Pro Diver Visions from Above 51051 (navidad) | reel-2026-12-08-464.mp4 |
