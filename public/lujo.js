@@ -1,4 +1,4 @@
-/* Relojes de lujo por encargo (Certina, Tissot, Seiko, Bulova). Precios en colones. */
+/* Relojes de lujo por encargo (Certina, Tissot, Seiko, Bulova, GLOCK). Precios en colones. */
 window.LUJO = [
   {"id": "L-B0H5X4TVRV", "brand": "Certina", "name": "DS Super PH2000M Titanio", "sub": "Suizo automático · Titanio · 43 mm", "price": 791000, "img": "https://m.media-amazon.com/images/I/71KJyhEvcyL._AC_SL600_.jpg", "eta": "15 a 20 días"},
   {"id": "L-B0BDN3ZCYJ", "brand": "Certina", "name": "DS Super PH500M", "sub": "Suizo automático · Buzo 500 m · 43 mm", "price": 593500, "img": "https://m.media-amazon.com/images/I/61joYCq9DvL._AC_SL600_.jpg", "eta": "15 a 20 días", "agotado": true},
@@ -11,5 +11,20 @@ window.LUJO = [
   {"id": "L-B08J8B7JJ7", "brand": "Seiko", "name": "Prospex SRPF03 Special Edition", "sub": "Automático · Buzo 200 m", "price": 276000, "antes": 316000, "img": "https://m.media-amazon.com/images/I/71u8bLT+O6L._AC_SL600_.jpg", "eta": "15 a 20 días"},
   {"id": "L-B07PGHH1JM", "brand": "Bulova", "name": "Marine Star Serie A 98A226", "sub": "Automático · Esfera blanca · Correa naranja", "price": 204500, "img": "https://m.media-amazon.com/images/I/81OQymqYPxL._AC_SL600_.jpg", "eta": "15 a 20 días", "antes": 368000},
   {"id": "L-B01HGWCNS6", "brand": "Bulova", "name": "Classic Sutton Skeleton 96A187", "sub": "Automático · Esfera esqueleto · 43 mm", "price": 239500, "img": "https://m.media-amazon.com/images/I/61Pw1MuskEL._AC_SL600_.jpg", "eta": "15 a 20 días", "antes": 378000},
-  {"id": "L-B0C9LK6YTS", "brand": "Bulova", "name": "Marine Star Marc Anthony 98D184", "sub": "Automático · Esfera azul · Corazón abierto", "price": 294000, "antes": 427500, "img": "https://m.media-amazon.com/images/I/81tO6250gqL._AC_SL600_.jpg", "eta": "15 a 20 días"}
+  {"id": "L-B0C9LK6YTS", "brand": "Bulova", "name": "Marine Star Marc Anthony 98D184", "sub": "Automático · Esfera azul · Corazón abierto", "price": 294000, "antes": 427500, "img": "https://m.media-amazon.com/images/I/81tO6250gqL._AC_SL600_.jpg", "eta": "15 a 20 días"},
+  {"id": "L-B0D9WCLKJH", "brand": "GLOCK", "name": "Dama Nácar", "sub": "Cuarzo · 35–38 mm · Esfera de nácar · Malla de acero", "price": 157500, "img": "assets/glock/B0D9WCLKJH_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0GRWCMMP6", "brand": "GLOCK", "name": "GW-37 Dorado y Verde", "sub": "Cuarzo · 44 mm · Caja dorada · Esfera verde · Fecha", "price": 172000, "img": "assets/glock/B0GRWCMMP6_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0F1Y4JB4C", "brand": "GLOCK", "name": "GW-12 Acero Esfera Verde", "sub": "Cuarzo · 44 mm · Malla de acero · Fecha", "price": 182000, "img": "assets/glock/B0F1Y4JB4C_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0DZJ2C2C4", "brand": "GLOCK", "name": "GW-12 Negro Total", "sub": "Cuarzo · 44 mm · Malla negra · Fecha", "price": 182000, "img": "assets/glock/B0DZJ2C2C4_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0D9WBRFQL", "brand": "GLOCK", "name": "Rectangular Verde", "sub": "Cuarzo · 48 × 38 mm · Esfera verde · Fecha", "price": 182000, "img": "assets/glock/B0D9WBRFQL_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0D9WBLHBW", "brand": "GLOCK", "name": "GW-23 Digital Champán", "sub": "Digital · 49,5 × 38,5 mm · Caja de acero", "price": 182000, "img": "assets/glock/B0D9WBLHBW_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0F1TX34P7", "brand": "GLOCK", "name": "GW-15 Buzo Azul", "sub": "Cuarzo · 43 mm · Bisel numerado · Correa azul", "price": 207000, "img": "assets/glock/B0F1TX34P7_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0F29QBM8B", "brand": "GLOCK", "name": "GW-24 Analógico y Digital", "sub": "Doble pantalla · 44 mm · Malla negra", "price": 231500, "img": "assets/glock/B0F29QBM8B_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0DWSYMPMK", "brand": "GLOCK", "name": "Solar Negro", "sub": "Solar recargable · 40–42 mm · Malla negra · Fecha", "price": 231500, "img": "assets/glock/B0DWSYMPMK_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0D9WCLWFM", "brand": "GLOCK", "name": "GW-15 Brújula Negro", "sub": "Cuarzo · 43 mm · Bisel con puntos cardinales", "price": 291000, "img": "assets/glock/B0D9WCLWFM_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0DWT217WZ", "brand": "GLOCK", "name": "Solar Cronógrafo Negro y Naranja", "sub": "Solar recargable · 40–42 mm · Correa naranja", "price": 291000, "img": "assets/glock/B0DWT217WZ_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0D9WCSJ9Z", "brand": "GLOCK", "name": "Dama GW-28 Oro Rosa", "sub": "Cuarzo · 35 mm · Esfera gris · 100 m", "price": 291000, "img": "assets/glock/B0D9WCSJ9Z_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0DWSZ4J4M", "brand": "GLOCK", "name": "Multi-Links Cronógrafo Azul", "sub": "Cuarzo · 46 mm · 200 m · Brazalete de acero", "price": 390000, "img": "assets/glock/B0DWSZ4J4M_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0D9WBYN8K", "brand": "GLOCK", "name": "Automático Esqueleto Negro", "sub": "Automático · 42–45 mm · Esfera esqueleto", "price": 424500, "img": "assets/glock/B0D9WBYN8K_0.webp", "eta": "15 a 20 días"},
+  {"id": "L-B0GGZG7KDJ", "brand": "GLOCK", "name": "Automático Esqueleto Dorado", "sub": "Automático · 42–45 mm · Caja dorada · Malla negra", "price": 498500, "img": "assets/glock/B0GGZG7KDJ_0.webp", "eta": "15 a 20 días"}
 ];
