@@ -36,3 +36,4 @@
 | 2026-12-07 | 19:00 | REGALOS | Regalos que brillan · dorados: 472, 583, 609, 598 | reel-2026-12-07-regalos.mp4 |
 | 2026-12-08 | 12:30 | 464 | Invicta Pro Diver Visions from Above 51051 (navidad) | reel-2026-12-08-464.mp4 |
 | 2026-12-09 | 19:00 | 531 | Invicta Specialty Horotriad 50324 Celeste (navidad) | reel-2026-12-09-531.mp4 |
+| 2026-12-10 | 19:00 | REGALOS | 4 regalos para él: 594, 610, 582, 584 | reel-2026-12-10-regalos.mp4 |

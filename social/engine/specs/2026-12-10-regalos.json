@@ -1,0 +1,11 @@
+{
+ "titulo": "4 regalos para él",
+ "sub": "desde ₡48.500",
+ "voz_intro": "¿No sabés qué regalarle a él esta Navidad? Aquí tenés cuatro relojes que le van a encantar, desde cuarenta y ocho mil quinientos colones.",
+ "items": [
+  {"ref": "594", "name": "Invicta Specialty 70920 Cronógrafo Turquesa", "price": 48500, "oferta": null, "say": "Opción uno: Invicta Specialty cronógrafo con esfera turquesa, a cuarenta y ocho mil quinientos."},
+  {"ref": "610", "name": "Invicta Pro Diver Titan 48117 Pepsi", "price": 50000, "oferta": null, "say": "Opción dos: Invicta Pro Diver Titan, con bisel rojo y azul estilo Pepsi, a cincuenta mil."},
+  {"ref": "582", "name": "Invicta Pro Diver Automático 8928 Dos Tonos", "price": 52000, "oferta": null, "say": "Opción tres: Invicta Pro Diver automático en dos tonos, que no usa batería, a cincuenta y dos mil."},
+  {"ref": "584", "name": "Invicta Pro Diver SCUBA 0069 Acero y Negro", "price": 52000, "oferta": null, "say": "Opción cuatro: Invicta SCUBA cronógrafo de cuarenta y ocho milímetros, en acero y negro, a cincuenta y dos mil."}
+ ]
+}
