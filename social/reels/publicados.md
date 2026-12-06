@@ -38,3 +38,4 @@
 | 2026-12-09 | 19:00 | 531 | Invicta Specialty Horotriad 50324 Celeste (navidad) | reel-2026-12-09-531.mp4 |
 | 2026-12-10 | 19:00 | REGALOS | 4 regalos para él: 594, 610, 582, 584 | reel-2026-12-10-regalos.mp4 |
 | 2026-12-11 | 12:30 | 517 | Invicta Angel Ephemera 50110 Plateado y Dorado (navidad) | reel-2026-12-11-517.mp4 |
+| 2026-12-12 | 12:30 | 554 | Casio Illuminator AE-1500 Negro (navidad) | reel-2026-12-12-554.mp4 |
