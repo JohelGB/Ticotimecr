@@ -32,7 +32,7 @@ ct(630,f'¡Solo quedan {len(libres)}!',F(BLK,48),RED)
 # cuadrícula
 n=len(libres); cols=6 if n>30 else 5 if n>16 else 4
 rows=math.ceil(n/cols); top,bot=710,1590
-cs=min(150,int((W-120-(cols-1)*18)/cols),int((bot-top-(rows-1)*18)/rows)); g=18
+cs=min(230 if n<=6 else 150,int((W-120-(cols-1)*18)/cols),int((bot-top-(rows-1)*18)/rows)); g=18
 gw=cols*cs+(cols-1)*g; x0=(W-gw)//2; gh=rows*cs+(rows-1)*g; y0=top+((bot-top)-gh)//2
 f=F(BLK,int(cs*0.5))
 for i,nn in enumerate(libres):
