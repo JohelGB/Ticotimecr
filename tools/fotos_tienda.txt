@@ -24,3 +24,4 @@
 660 44520
 661 37145
 218 https://www.casio.com/content/dam/casio/product-info/locales/intl/en/timepiece/product/watch/E/EF/EFV/efv-160d-7av/assets/EFV-160D-7AV.png
+219 https://www.casio.com/content/dam/casio/product-info/locales/intl/en/timepiece/product/watch/E/EF/efk/efk-100d-2a/assets/EFK-100D-2A.png
