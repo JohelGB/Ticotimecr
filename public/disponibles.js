@@ -1,6 +1,9 @@
 // Relojes disponibles (entrega inmediata). Cada reloj es pieza única.
 // Aquí van las fotos, descripciones y precios de respaldo. Lo que está disponible y su precio se leen de la hoja (ver abajo).
 window.STOCK = [
+  {ref:218,img:"assets/disponibles/218.webp",brand:"Casio",name:"Casio Edifice EFV-160D Blanco",price:76500,c:"#e6e6e6",
+   sub:"Cuarzo · 40 mm · Acero · Esfera blanca · Fecha",
+   desc:["Esfera blanca con patrón Clous de Paris (pirámides en relieve), inspirado en el automovilismo.", "Tres agujas con fecha.", "Caja de acero inoxidable de 40 mm, delgada (10 mm) y cómoda.", "Brazalete de acero con cierre desplegable de un toque.", "Cristal mineral ligeramente curvo y resistente al agua 100 m.", "Garantía TicoTime de 3 meses."]},
   {ref:628,img:"assets/disponibles/628.webp",brand:"Invicta",name:"Invicta Speedway Bolthead 45754 Dorado",price:55000,c:"#c9a23a",
    sub:"Cuarzo · 50 mm · Dorado y negro · Cronógrafo",
    desc:["Caja grande de 50 mm totalmente dorada con bisel de números en relieve.",
