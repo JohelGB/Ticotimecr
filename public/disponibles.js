@@ -1,6 +1,9 @@
 // Relojes disponibles (entrega inmediata). Cada reloj es pieza única.
 // Aquí van las fotos, descripciones y precios de respaldo. Lo que está disponible y su precio se leen de la hoja (ver abajo).
 window.STOCK = [
+  {ref:219,img:"assets/disponibles/219.webp",brand:"Casio",name:"Casio Edifice Automático EFK-100D Azul",price:176500,c:"#1f3f8f",
+   sub:"Automático · 39 mm · Acero · Esfera azul · Zafiro",
+   desc:["Movimiento automático: no usa batería, se carga con el movimiento de la muñeca (reserva de unas 40 horas).", "Esfera azul texturizada que imita la fibra de carbono forjada de los autos deportivos.", "Fondo transparente: se ve el mecanismo funcionando.", "Cristal de zafiro, muy resistente a rayones.", "Caja y brazalete de acero inoxidable con cierre desplegable. Resistente al agua 100 m.", "Garantía TicoTime de 3 meses."]},
   {ref:218,img:"assets/disponibles/218.webp",brand:"Casio",name:"Casio Edifice EFV-160D Blanco",price:76500,c:"#e6e6e6",
    sub:"Cuarzo · 40 mm · Acero · Esfera blanca · Fecha",
    desc:["Esfera blanca con patrón Clous de Paris (pirámides en relieve), inspirado en el automovilismo.", "Tres agujas con fecha.", "Caja de acero inoxidable de 40 mm, delgada (10 mm) y cómoda.", "Brazalete de acero con cierre desplegable de un toque.", "Cristal mineral ligeramente curvo y resistente al agua 100 m.", "Garantía TicoTime de 3 meses."]},
