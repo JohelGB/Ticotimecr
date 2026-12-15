@@ -22,7 +22,7 @@ for q in QS or (["fossil watch women", "fossil watches for women", "fossil women
             print(q, page, len(ASINS), flush=True)
         except Exception as e:
             print("busqueda", q, e, flush=True)
-        time.sleep(2)
+        time.sleep(25 if QS else 2)
 for a in reversed(extra):
     if a in ASINS: ASINS.remove(a)
     ASINS.insert(0, a)
