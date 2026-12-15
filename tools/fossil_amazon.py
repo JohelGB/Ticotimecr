@@ -3,7 +3,9 @@
 ASIN, título, precio USD, precio de lista, disponibilidad, modelo, imágenes y viñetas."""
 import json, re, time, urllib.request, urllib.parse, sys, os
 MUJER = os.environ.get("MUJER") == "1"
-SALIDA = "tools/fossil_amazon_mujer.json" if MUJER else "tools/fossil_amazon.json"
+QS = [q.strip() for q in os.environ.get("QUERIES", "").split("|") if q.strip()]
+SALIDA = os.environ.get("SALIDA") or ("tools/fossil_amazon_mujer.json" if MUJER else "tools/fossil_amazon.json")
+FILTRO = [f.lower() for f in os.environ.get("FILTRO", "").split("|") if f]
 sys.path.insert(0, 'tools')
 from ofertas import parse, fetch, UA
 ASINS = []
@@ -11,8 +13,8 @@ def get(u):
     r = urllib.request.Request(u, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9", "Accept": "text/html"})
     return urllib.request.urlopen(r, timeout=25).read().decode("utf-8", "ignore")
 extra = []
-for q in (["fossil watch women", "fossil watches for women", "fossil women watch rose gold", "fossil jacqueline watch", "fossil carlie watch"] if MUJER else ["fossil watch men", "fossil watch women", "fossil watches for men", "fossil watches for women"]):
-    for page in (1, 2):
+for q in QS or (["fossil watch women", "fossil watches for women", "fossil women watch rose gold", "fossil jacqueline watch", "fossil carlie watch"] if MUJER else ["fossil watch men", "fossil watch women", "fossil watches for men", "fossil watches for women"]):
+    for page in ((1,) if QS else (1, 2)):
         try:
             h = get("https://www.amazon.com/s?" + urllib.parse.urlencode({"k": q, "page": page}))
             for a in re.findall(r'data-asin="(B0[A-Z0-9]{8})"', h):
@@ -29,6 +31,7 @@ for a in ASINS[:90]:
     h = fetch(a)
     if not h: continue
     d = parse(h)
+    if FILTRO and not any(f in d.get("title", "").lower() for f in FILTRO): continue
     if not d.get("ok") or "fossil" not in d.get("title", "").lower() or (MUJER and "men's" in d.get("title","").lower().replace("women's","")): continue
     imgs = re.findall(r'"hiRes":"(https://m\.media-amazon\.com/images/I/[^"]+)"', h)
     seen = []; [seen.append(i) for i in imgs if i not in seen]
