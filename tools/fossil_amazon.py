@@ -26,8 +26,9 @@ for q in QS or (["fossil watch women", "fossil watches for women", "fossil women
 for a in reversed(extra):
     if a in ASINS: ASINS.remove(a)
     ASINS.insert(0, a)
-out = {}
+out = json.load(open(SALIDA)) if (QS and os.path.exists(SALIDA)) else {}
 for a in ASINS[:90]:
+    if a in out: continue
     h = fetch(a)
     if not h: continue
     d = parse(h)
