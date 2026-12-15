@@ -1,0 +1,26 @@
+name: Precios de relojes por encargo (diario 6 am)
+on:
+  schedule:
+    - cron: '0 12 * * *'   # 6:00 am hora de Costa Rica
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: encargos-precios, cancel-in-progress: false }
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q beautifulsoup4
+      - run: python tools/encargos_precios.py
+      - name: Verificar y publicar
+        run: |
+          node -e "global.window={};global.document={};try{eval(require('fs').readFileSync('public/disponibles.js','utf8'))}catch(e){};const E=window.ENCARGOS_FIJOS;if(!E||E.length<400){console.error('lista rota');process.exit(1)};console.log(E.length,'encargos')"
+          cat tools/encargos_reporte.json | head -c 3000
+          git config user.name "JohelGB"; git config user.email "johel.g.b@gmail.com"
+          git add public/disponibles.js tools/encargos_estado.json tools/encargos_reporte.json
+          git commit -m "Precios por encargo actualizados (automático)" || exit 0
+          git pull --rebase && git push
