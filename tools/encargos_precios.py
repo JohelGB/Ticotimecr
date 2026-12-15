@@ -11,9 +11,9 @@ y recalcula el precio en colones con la fórmula de siempre:
   Amazon / eBay: redondeo_arriba_500( usd × 1.07 × TC + 4000 + ganancia )
   ganancia: la del campo ganancia del reloj; si no tiene, por rango del usd_pagado:
             <43 → 12000 · 43-60 → 14500 · 60-100 → 18000 · 100-200 → 22000 · 200-350 → 30000 · ≥350 → 40000 (G-Shock mínimo 25000)
-  Invicta con cupon:N → usd_pagado = usd × (1 - N/100) y "antes" = el precio sin cupón.
+  Invicta: si la página anuncia "NN% OFF - Code" se aplica como cupon:NN → usd_pagado = usd × (1 - N/100) y "antes" = el precio sin cupón.
 Si un reloj ya no está a la venta lo marca agotado:true (la página lo oculta); si vuelve, se lo quita.
-Por seguridad NO cambia un precio que suba o baje más de 45 % de una vez (lo anota en el reporte para revisarlo a mano).
+Por seguridad NO cambia un precio que suba o baje más de 60 % de una vez (lo anota en el reporte para revisarlo a mano).
 Deja el resumen en tools/encargos_reporte.json.
 """
 import datetime, json, math, os, random, re, sys, time, urllib.request
@@ -26,7 +26,7 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 CR = datetime.timezone(datetime.timedelta(hours=-6))
 TC, TAX, TRAIDA = 462, 1.07, 4000
 ENVIO_INVICTA, PROTECCION = 12.99, 5.99
-MAX_CAMBIO = 0.45
+MAX_CAMBIO = 0.6
 DISP = os.path.join(ROOT, "public/disponibles.js")
 EST = os.path.join(ROOT, "tools/encargos_estado.json")
 REP = os.path.join(ROOT, "tools/encargos_reporte.json")
@@ -62,8 +62,9 @@ def invicta(src):
     m = re.search(r"/products/([^/?#]+)", src)
     if not m:
         return None
+    h = m.group(1)
     try:
-        d = json.loads(get(f"https://invictastores.com/products/{m.group(1)}.js"))
+        d = json.loads(get(f"https://invictastores.com/products/{h}.js"))
     except urllib.error.HTTPError as e:
         return {"ok": True, "available": False} if e.code == 404 else None
     except Exception:
@@ -71,7 +72,16 @@ def invicta(src):
     vs = [v for v in d.get("variants", []) if v.get("available")]
     if not vs:
         return {"ok": True, "available": False}
-    return {"ok": True, "available": True, "price": min(v["price"] for v in vs) / 100.0}
+    out = {"ok": True, "available": True, "price": min(v["price"] for v in vs) / 100.0, "cupon": 0}
+    # cupón que la tienda anuncia en la página del producto, p. ej. "40% OFF - Code: WATCH40"
+    try:
+        page = get(f"https://invictastores.com/products/{h}")
+        c = re.search(r"(\d{1,2})% OFF - Code", page)
+        if c:
+            out["cupon"] = int(c.group(1))
+    except Exception:
+        out["cupon"] = None  # no se pudo leer la página: se deja el cupón que tenía
+    return out
 
 
 def ebay(src):
@@ -91,16 +101,24 @@ def ebay(src):
     return {"ok": True, "available": True, "price": float(m.group(1).replace(",", ""))}
 
 
+AMAZON_POR_DIA = 100  # Amazon frena si se le piden muchas páginas seguidas: se revisan por turnos (todos en ~3 días)
+
+
 def amazon(src):
     m = re.search(r"/dp/([A-Z0-9]{10})", src)
     if not m:
         return None
     h = amazon_fetch(m.group(1))
-    time.sleep(random.uniform(1.5, 3.0))
+    time.sleep(random.uniform(2.5, 5.0))
     if h is None:
         return None
     d = amazon_parse(h)
     if not d.get("ok"):
+        return None
+    if d.get("price") is None:
+        # solo se da por agotado si la página lo dice claramente; si no, es una página rara: no se toca
+        if re.search(r"currently unavailable|no disponible por el momento", h, re.I):
+            return {"ok": True, "available": False}
         return None
     return {"ok": True, "available": bool(d.get("available")), "price": d.get("price")}
 
@@ -133,6 +151,10 @@ def main():
     rep = {"fecha": datetime.datetime.now(CR).strftime("%Y-%m-%d %H:%M"), "revisados": 0, "sin_revisar": 0,
            "subieron": [], "bajaron": [], "agotados": [], "volvieron": [], "a_revisar": []}
     nuevo_blk = blk
+    am = [campo(e, "id", num=False) for e in ents if "amazon." in (campo(e, "src", num=False) or "")]
+    off = est.get("_amazon_offset", 0) % max(len(am), 1)
+    turno = set((am[off:] + am[:off])[:AMAZON_POR_DIA])
+    est["_amazon_offset"] = off + AMAZON_POR_DIA
     for e in ents:
         rid = campo(e, "id", num=False)
         src = campo(e, "src", num=False) or ""
@@ -145,6 +167,8 @@ def main():
         cupon = campo(e, "cupon")
         cupon = int(cupon) if isinstance(cupon, float) else 0
         agot = campo(e, "agotado", num=False) == "true"
+        if tienda == "amazon" and rid not in turno:
+            continue  # le toca otro día
         try:
             d = invicta(src) if tienda == "invicta" else amazon(src) if tienda == "amazon" else ebay(src) if tienda == "ebay" else None
         except Exception as ex:  # nunca botar la corrida por un reloj
@@ -171,15 +195,18 @@ def main():
                 prev_item = est.get(rid)
                 est[rid] = new_usd
                 new_usd = round(usd + (new_usd - prev_item), 2) if prev_item is not None else usd
-            if usd and abs(new_usd - usd) > 0.009:
-                np, antes = precio(tienda, new_usd, gan, brand, cupon)
+            new_cupon = cupon
+            if tienda == "invicta" and d.get("cupon") is not None:
+                new_cupon = d["cupon"]
+            if usd and (abs(new_usd - usd) > 0.009 or new_cupon != cupon):
+                np, antes = precio(tienda, new_usd, gan, brand, new_cupon)
                 if price and abs(np - price) / price > MAX_CAMBIO:
                     rep["a_revisar"].append({"reloj": name, "id": rid, "antes": price, "nuevo": np, "usd": [usd, new_usd]})
                 else:
                     e2 = poner(e2, "usd", f"{new_usd:g}")
                     e2 = poner(e2, "price", str(np))
-                    if cupon and antes:
-                        e2 = poner(e2, "antes", str(antes))
+                    e2 = poner(e2, "cupon", str(new_cupon) if new_cupon else None)
+                    e2 = poner(e2, "antes", str(antes) if (new_cupon and antes) else None)
                     if np != price:
                         rep["subieron" if np > price else "bajaron"].append({"reloj": name, "antes": price, "ahora": np})
         if e2 != e:

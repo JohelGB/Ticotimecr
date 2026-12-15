@@ -1,7 +1,7 @@
 name: Precios de relojes por encargo (diario 6 am)
 on:
-#  schedule:
-#    - cron: '0 12 * * *'   # 6:00 am hora de Costa Rica (pausado hasta revisar Invicta)
+  schedule:
+    - cron: '0 12 * * *'   # 6:00 am hora de Costa Rica
   workflow_dispatch:
 permissions:
   contents: write
