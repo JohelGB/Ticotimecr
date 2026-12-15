@@ -1,6 +1,9 @@
 // Relojes disponibles (entrega inmediata). Cada reloj es pieza única.
 // Aquí van las fotos, descripciones y precios de respaldo. Lo que está disponible y su precio se leen de la hoja (ver abajo).
 window.STOCK = [
+  {ref:690,img:"assets/disponibles/690.webp",brand:"Invicta",name:"Invicta Speedway Vekta 48519 Oro Rosa",price:59900,c:"#c98f76",
+   sub:"Cuarzo · 41 mm · Oro rosa · Esfera café",
+   desc:["Diseño octagonal de lujo, estilo deportivo elegante.", "Caja de 41 mm y brazalete integrado de acero en tono oro rosa.", "Esfera café con textura horizontal, índices aplicados y fecha.", "Cristal mineral resistente.", "Resistente al agua 50 m.", "Garantía TicoTime de 3 meses."]},
   {ref:219,img:"assets/disponibles/219.webp",brand:"Casio",name:"Casio Edifice Automático EFK-100D Azul",price:176500,c:"#1f3f8f",
    sub:"Automático · 39 mm · Acero · Esfera azul · Zafiro",
    desc:["Movimiento automático: no usa batería, se carga con el movimiento de la muñeca (reserva de unas 40 horas).", "Esfera azul texturizada que imita la fibra de carbono forjada de los autos deportivos.", "Fondo transparente: se ve el mecanismo funcionando.", "Cristal de zafiro, muy resistente a rayones.", "Caja y brazalete de acero inoxidable con cierre desplegable. Resistente al agua 100 m.", "Garantía TicoTime de 3 meses."]},
