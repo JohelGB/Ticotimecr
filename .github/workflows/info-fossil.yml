@@ -14,9 +14,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install -q beautifulsoup4
-      - run: python tools/fossil_amazon.py || true
+      - run: MUJER=1 python tools/fossil_amazon.py || true
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898242+github-actions[bot]@users.noreply.github.com"
-          git add tools/fossil_amazon.json
+          git add tools/fossil_amazon_mujer.json
           git commit -m "Info de relojes FOSSIL (Actions)" || exit 0
           git pull --rebase && git push
