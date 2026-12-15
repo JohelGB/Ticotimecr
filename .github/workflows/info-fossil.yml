@@ -1,7 +1,7 @@
 name: Info de relojes FOSSIL (Amazon)
 on:
   push:
-    paths: ['tools/fossil_amazon.py']
+    paths: ['tools/fossil_buscar.txt']
   workflow_dispatch:
 permissions:
   contents: write
