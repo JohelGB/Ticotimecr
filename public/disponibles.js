@@ -1,6 +1,15 @@
 // Relojes disponibles (entrega inmediata). Cada reloj es pieza única.
 // Aquí van las fotos, descripciones y precios de respaldo. Lo que está disponible y su precio se leen de la hoja (ver abajo).
 window.STOCK = [
+  {ref:695,img:"assets/disponibles/695.webp",brand:"Invicta",name:"Invicta S1 Rally Kinesia 49983 Blanco",price:45000,c:"#e8e8e8",
+   sub:"Cronógrafo · 47 mm · Caja transparente · Correa blanca",
+   desc:["Caja tipo tonneau de 47 mm con bisel transparente y detalles dorados.", "Cronógrafo de cuarzo con tres subesferas doradas y fecha.", "Esfera blanca con números arábigos grandes en dorado.", "Correa de silicón blanca, cómoda y ligera.", "Estilo deportivo y llamativo, edición S1 Rally.", "Garantía TicoTime de 3 meses."]},
+  {ref:696,img:"assets/disponibles/696.webp",brand:"Invicta",name:"Invicta Wildflower 69918 Dorado",price:38500,c:"#c9a23a",
+   sub:"Dama · Cuarzo · 32 mm · Acero dorado · Cristales",
+   desc:["Reloj de dama elegante en acero tono dorado.", "Caja de 32 mm, delicada y fina.", "Esfera dorada nacarada con aro de cristales y números romanos.", "Brazalete de eslabones dorados.", "Ideal para regalo de Navidad.", "Garantía TicoTime de 3 meses."]},
+  {ref:697,img:"assets/disponibles/697.webp",brand:"Invicta",name:"Invicta Angel Ephemera 50111 Oro Rosa",price:38500,c:"#d8a38f",
+   sub:"Dama · Multifunción · 38 mm · Oro rosa · Cristales",
+   desc:["Reloj de dama en acero tono oro rosa.", "Bisel con cristales que brillan con la luz.", "Esfera oro rosa con tres subesferas decorativas.", "Caja de 38 mm y brazalete de acero oro rosa.", "Elegante para el día a día o para regalar.", "Garantía TicoTime de 3 meses."]},
   {ref:690,img:"assets/disponibles/690.webp",brand:"Invicta",name:"Invicta Speedway Vekta 48519 Oro Rosa",price:59900,c:"#c98f76",
    sub:"Cuarzo · 41 mm · Oro rosa · Esfera café",
    desc:["Diseño octagonal de lujo, estilo deportivo elegante.", "Caja de 41 mm y brazalete integrado de acero en tono oro rosa.", "Esfera café con textura horizontal, índices aplicados y fecha.", "Cristal mineral resistente.", "Resistente al agua 50 m.", "Garantía TicoTime de 3 meses."]},
