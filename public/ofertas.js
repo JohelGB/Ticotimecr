@@ -1,13 +1,13 @@
 /* TicoTime CR — Ofertas del día. Se actualiza automáticamente. */
 window.OFERTAS = {
-  revisado: "2026-12-16T14:26:00-06:00",
+  revisado: "2026-12-17T15:31:00-06:00",
   items: [
     {"id": "A-B0C8JMCTYR", "name": "Bulova Classic Diamantes Dama", "cat": "D", "brand": "Bulova", "price": 132500, "antes": 234500, "off": 43, "img": "https://m.media-amazon.com/images/I/71cn1jZ-o-L._AC_SL600_.jpg", "eta": "15 a 20 días"},
-    {"id": "A-B09VM49S54", "name": "Bulova Marine Star 98B384", "cat": "H", "brand": "Bulova", "price": 184500, "antes": 321000, "off": 43, "img": "https://m.media-amazon.com/images/I/71l+q+oA2NL._AC_SL600_.jpg", "eta": "15 a 20 días"},
+    {"id": "A-B09VM49S54", "name": "Bulova Marine Star 98B384", "cat": "H", "brand": "Bulova", "price": 187500, "antes": 321000, "off": 42, "img": "https://m.media-amazon.com/images/I/71l+q+oA2NL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B01HGWCNS6", "name": "Bulova Sutton 96A187 Automático Esqueleto", "cat": "H", "brand": "Bulova", "price": 234500, "antes": 403000, "off": 42, "img": "https://m.media-amazon.com/images/I/61Pw1MuskEL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B09VLNRXN5", "name": "Bulova Sutton 98B385", "cat": "H", "brand": "Bulova", "price": 161500, "antes": 271500, "off": 41, "img": "https://m.media-amazon.com/images/I/7116y64Aq-L._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B08MVK4YW6", "name": "Bulova Classic Diamante 98P197 Bicolor Dama", "cat": "D", "brand": "Bulova", "price": 152500, "antes": 259500, "off": 41, "img": "https://m.media-amazon.com/images/I/616e06+DUoS._AC_SL600_.jpg", "eta": "15 a 20 días"},
-    {"id": "A-B079G3P4DB", "name": "Bulova Marine Star 97B168 Cronógrafo", "cat": "H", "brand": "Bulova", "price": 212000, "antes": 343500, "off": 38, "img": "https://m.media-amazon.com/images/I/81dvG+N1teL._AC_SL600_.jpg", "eta": "15 a 20 días"},
+    {"id": "A-B079G3P4DB", "name": "Bulova Marine Star 97B168 Cronógrafo", "cat": "H", "brand": "Bulova", "price": 221000, "antes": 343500, "off": 36, "img": "https://m.media-amazon.com/images/I/81dvG+N1teL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B01MRIQ784", "name": "Invicta Pro Diver 23422", "cat": "H", "brand": "Invicta", "price": 67500, "antes": 103000, "off": 34, "img": "https://m.media-amazon.com/images/I/71ZOObWCQcL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B09Z34HRY9", "name": "Citizen Eco-Drive FE7090-55L Dama", "cat": "D", "brand": "Citizen", "price": 125000, "antes": 185000, "off": 32, "img": "https://m.media-amazon.com/images/I/71quXIZOP3L._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B0FLRHQXRG", "name": "Bulova Classic Mini 96P260 Diamante", "cat": "D", "brand": "Bulova", "price": 175500, "antes": 259500, "off": 32, "img": "https://m.media-amazon.com/images/I/61gvM7hFDvL._AC_SL600_.jpg", "eta": "15 a 20 días"},
@@ -21,6 +21,8 @@ window.OFERTAS = {
     {"id": "A-B07CGCQH55", "name": "Citizen Eco-Drive Dama", "cat": "D", "brand": "Citizen", "price": 216000, "antes": 271500, "off": 20, "img": "https://m.media-amazon.com/images/I/71GFYA+nw7L._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B0BRQQ4GQ4", "name": "Citizen Eco-Drive Dama", "cat": "D", "brand": "Citizen", "price": 195500, "antes": 244500, "off": 20, "img": "https://m.media-amazon.com/images/I/81dGY9c-OiL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B0C9VMYG5B", "name": "Citizen Eco-Drive Dama", "cat": "D", "brand": "Citizen", "price": 235500, "antes": 294000, "off": 20, "img": "https://m.media-amazon.com/images/I/7119Id3vlsL._AC_SL600_.jpg", "eta": "15 a 20 días"},
-    {"id": "A-B01GI9Z07Y", "name": "Casio", "cat": "H", "brand": "Casio", "price": 56000, "antes": 66500, "off": 16, "img": "https://m.media-amazon.com/images/I/61ui+Cu-X2L._AC_SL600_.jpg", "eta": "15 a 20 días"}
+    {"id": "A-B0DJDHYCQX", "name": "Invicta Pro Diver VD53", "cat": "H", "brand": "Invicta", "price": 42000, "antes": 51500, "off": 18, "img": "https://m.media-amazon.com/images/I/61a3h3ECT-L._AC_SL600_.jpg", "eta": "15 a 20 días"},
+    {"id": "A-B01GI9Z07Y", "name": "Casio", "cat": "H", "brand": "Casio", "price": 56000, "antes": 66500, "off": 16, "img": "https://m.media-amazon.com/images/I/61ui+Cu-X2L._AC_SL600_.jpg", "eta": "15 a 20 días"},
+    {"id": "A-B00444ULNY", "name": "Invicta Wildflower 0134 Dama", "cat": "D", "brand": "Invicta", "price": 54000, "antes": 64000, "off": 16, "img": "https://m.media-amazon.com/images/I/61ZzkvIrt1L._AC_SL600_.jpg", "eta": "15 a 20 días"}
   ]
 };
