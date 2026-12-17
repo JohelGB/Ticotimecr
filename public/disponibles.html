@@ -258,7 +258,7 @@ function render(){
 }
 let diaTimer = null;
 function renderDia(){
-  const d = STOCK.find(s => s.dayDeal), L = window.RIFA_LIBRES || [];
+  const d = STOCK.find(s => s.dayDeal), L = []; // rifa terminada
   $("dia").hidden = !d && !L.length;
   if (d) { const inCart = cart.includes(d.ref);
     $("diaCard").hidden = false;
