@@ -27,3 +27,5 @@
 219 https://www.casio.com/content/dam/casio/product-info/locales/intl/en/timepiece/product/watch/E/EF/efk/efk-100d-2a/assets/EFK-100D-2A.png
 690 48519
 558 49107
+712 69115
+713 11369
