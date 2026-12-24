@@ -1,57 +1,44 @@
 {
- "fecha": "2026-12-23 12:39",
- "revisados": 177,
- "sin_revisar": 283,
- "subieron": [
-  {
-   "reloj": "Invicta S1 Rally SCUBA 26097 Dorado",
-   "antes": 63000,
-   "ahora": 76000
-  },
-  {
-   "reloj": "Invicta Specialty Lautus 50090 Dorado y Acero",
-   "antes": 40500,
-   "ahora": 64500
-  }
- ],
+ "fecha": "2026-12-24 12:17",
+ "revisados": 165,
+ "sin_revisar": 294,
+ "subieron": [],
  "bajaron": [
   {
-   "reloj": "Invicta Celestial Pericyst 70452 Plateado",
-   "antes": 52000,
-   "ahora": 31500
+   "reloj": "Invicta Angel Luvienne 50626 Oro rosa",
+   "antes": 38500,
+   "ahora": 33500
   },
   {
-   "reloj": "Invicta Speedway Multifunction 48913 Acero",
+   "reloj": "Invicta Artist Surreal 51004 Dorado",
    "antes": 40500,
    "ahora": 34500
   },
   {
-   "reloj": "Invicta Grand Diver Solemnis 35726 Dorado",
-   "antes": 92000,
-   "ahora": 42000
+   "reloj": "Invicta Specialty Triovex 49967 Dorado y Acero",
+   "antes": 43500,
+   "ahora": 34000
   },
   {
-   "reloj": "Invicta Celestial Draco 69139 Dorado",
-   "antes": 33500,
-   "ahora": 31500
-  },
-  {
-   "reloj": "Invicta Angel 49945 Dorado",
-   "antes": 67000,
-   "ahora": 34500
+   "reloj": "Invicta Specialty Stratford 47468 Dorado y Acero",
+   "antes": 40000,
+   "ahora": 34000
   }
  ],
  "agotados": [
-  "Invicta Speedway Lustria 49126 Dorado y Acero",
-  "Invicta Specialty 49952 Dorado",
-  "Invicta Angel 70072 Dorado"
+  "Invicta Angel Tessia 69954 Plateado y Dorado",
+  "Invicta Sea Vulture Bathyal 47822 Dorado y Acero",
+  "Invicta Pro Diver Automático 17054 Dorado",
+  "Invicta Speedway Multifunción 46845 Dorado y Acero",
+  "Invicta S1 Rally Catenar 70146 Negro"
  ],
  "volvieron": [
-  "Invicta Wildflower Veylise 48229 Dorado y Acero",
-  "Invicta Celestial Pericyst 70452 Plateado",
-  "Invicta Specialty Fortitude 37145 Dorado",
-  "Invicta Grand Diver Solemnis 35726 Dorado",
-  "Invicta Pro Diver Glanzor 69522 Dorado"
+  "Invicta Angel Velaray 21384 Dorado",
+  "Invicta Speedway Dominus 50987 Acero",
+  "Invicta Specialty 69016 Acero",
+  "Invicta Speedway Vectus 49841 Negro",
+  "Invicta Specialty 49952 Dorado",
+  "Invicta Wildflower Princess 69324 Dorado"
  ],
  "a_revisar": [
   {
@@ -75,28 +62,58 @@
    ]
   },
   {
-   "reloj": "Invicta Angel Luvienne 50626 Oro rosa",
-   "id": "E-50626",
-   "antes": 38500,
+   "reloj": "Invicta Angel Flabell 44277 Negro",
+   "id": "E-44277",
+   "antes": 40000,
+   "nuevo": 64500,
+   "usd": [
+    28.99,
+    109.99
+   ]
+  },
+  {
+   "reloj": "Invicta Wildflower Paviette 50078 Acero",
+   "id": "E-50078",
+   "antes": 40500,
    "nuevo": 73000,
    "usd": [
-    25.99,
+    29.99,
     139.99
    ]
   },
   {
-   "reloj": "Invicta Mayamar Vandora 49476 Acero",
-   "id": "E-49476",
-   "antes": 43500,
-   "nuevo": 119500,
+   "reloj": "Invicta Angel Pixie 49073 Acero",
+   "id": "E-49073",
+   "antes": 33500,
+   "nuevo": 58000,
    "usd": [
-    35.99,
-    169.99
+    25.99,
+    99.99
    ]
   },
   {
-   "reloj": "Invicta Angel Luvora 49842 Acero",
-   "id": "E-49842",
+   "reloj": "Invicta Angel Nacellea 28479 Acero",
+   "id": "E-28479",
+   "antes": 43500,
+   "nuevo": 110000,
+   "usd": [
+    35.99,
+    149.99
+   ]
+  },
+  {
+   "reloj": "Invicta Angel Luvienne 50624 Dorado",
+   "id": "E-50624",
+   "antes": 43500,
+   "nuevo": 105000,
+   "usd": [
+    35.99,
+    139.99
+   ]
+  },
+  {
+   "reloj": "Invicta Angel Velaray 21384 Dorado",
+   "id": "E-21384",
    "antes": 45500,
    "nuevo": 100000,
    "usd": [
@@ -105,63 +122,33 @@
    ]
   },
   {
-   "reloj": "Invicta Akula Vellumia 50692 Negro",
-   "id": "E-50692",
-   "antes": 38500,
-   "nuevo": 90000,
-   "usd": [
-    25.99,
-    109.99
-   ]
-  },
-  {
-   "reloj": "Invicta Pro Diver Aurenova 50957 Acero",
-   "id": "E-50957",
-   "antes": 40000,
+   "reloj": "Invicta Speedway Dominus 50987 Acero",
+   "id": "E-50987",
+   "antes": 37000,
    "nuevo": 81000,
    "usd": [
-    28.99,
+    22.99,
     99.99
    ]
   },
   {
-   "reloj": "Invicta Speedway Multifunction 46855 Dorado",
-   "id": "E-46855",
-   "antes": 40000,
+   "reloj": "Invicta Specialty 69016 Acero",
+   "id": "E-69016",
+   "antes": 32500,
    "nuevo": 81000,
    "usd": [
-    28.99,
+    13.99,
     99.99
    ]
   },
   {
-   "reloj": "Invicta Celestial Caelis 50194 Acero",
-   "id": "E-50194",
-   "antes": 40500,
-   "nuevo": 100000,
+   "reloj": "Invicta Specialty Vector Field 6621 Acero",
+   "id": "E-6621",
+   "antes": 34500,
+   "nuevo": 73000,
    "usd": [
     29.99,
-    129.99
-   ]
-  },
-  {
-   "reloj": "Invicta S1 Rally Diablo 50606 Dorado",
-   "id": "E-50606",
-   "antes": 43500,
-   "nuevo": 119500,
-   "usd": [
-    35.99,
-    169.99
-   ]
-  },
-  {
-   "reloj": "Invicta Celestial Caelestis 48562 Blanco y Dorado",
-   "id": "E-48562",
-   "antes": 43500,
-   "nuevo": 114500,
-   "usd": [
-    35.99,
-    159.99
+    139.99
    ]
   },
   {
@@ -185,6 +172,16 @@
    ]
   },
   {
+   "reloj": "Invicta Speedway Vectus 49841 Negro",
+   "id": "E-49841",
+   "antes": 53000,
+   "nuevo": 129500,
+   "usd": [
+    49.99,
+    189.99
+   ]
+  },
+  {
    "reloj": "Invicta Speedway Finish Line 34159 Acero",
    "id": "E-34159",
    "antes": 56000,
@@ -205,13 +202,13 @@
    ]
   },
   {
-   "reloj": "Invicta Specialty Twin-Axis 50778 Verde",
-   "id": "E-50778",
-   "antes": 66000,
-   "nuevo": 172000,
+   "reloj": "Invicta Grand Diver Solemnis 35726 Dorado",
+   "id": "E-35726",
+   "antes": 42000,
+   "nuevo": 92000,
    "usd": [
-    69.99,
-    259.99
+    55.99,
+    189.99
    ]
   },
   {
@@ -265,6 +262,16 @@
    ]
   },
   {
+   "reloj": "Invicta Specialty 49952 Dorado",
+   "id": "E-49952",
+   "antes": 40500,
+   "nuevo": 70000,
+   "usd": [
+    29.99,
+    129.99
+   ]
+  },
+  {
    "reloj": "Invicta Speedway Ignition 47116 Dorado y Acero",
    "id": "E-47116",
    "antes": 56000,
@@ -292,16 +299,6 @@
    "usd": [
     59.99,
     219.99
-   ]
-  },
-  {
-   "reloj": "Invicta Specialty Triovex 49967 Dorado y Acero",
-   "id": "E-49967",
-   "antes": 43500,
-   "nuevo": 70000,
-   "usd": [
-    35.99,
-    129.99
    ]
   },
   {
@@ -355,46 +352,6 @@
    ]
   },
   {
-   "reloj": "Invicta Cuadro Dexia 50358 Dorado",
-   "id": "E-50358",
-   "antes": 40500,
-   "nuevo": 119500,
-   "usd": [
-    29.99,
-    169.99
-   ]
-  },
-  {
-   "reloj": "Invicta Angel Ephemera 50110 Dorado y Acero",
-   "id": "E-50110",
-   "antes": 40500,
-   "nuevo": 95000,
-   "usd": [
-    29.99,
-    119.99
-   ]
-  },
-  {
-   "reloj": "Invicta Bolt Glintara 50396 Dorado",
-   "id": "E-50396",
-   "antes": 43500,
-   "nuevo": 110000,
-   "usd": [
-    35.99,
-    149.99
-   ]
-  },
-  {
-   "reloj": "Invicta Wildflower 48233 Dorado y Acero",
-   "id": "E-48233",
-   "antes": 39000,
-   "nuevo": 76000,
-   "usd": [
-    26.99,
-    89.99
-   ]
-  },
-  {
    "reloj": "Invicta Angel Ephemera 50109 Dorado",
    "id": "E-50109",
    "antes": 40500,
@@ -405,42 +362,22 @@
    ]
   },
   {
-   "reloj": "Invicta Angel 70070 Dorado",
-   "id": "E-70070",
+   "reloj": "Invicta Specialty Diametrix 50189 Dorado y Acero",
+   "id": "E-50189",
    "antes": 43500,
-   "nuevo": 105000,
+   "nuevo": 129500,
    "usd": [
     35.99,
-    139.99
+    189.99
    ]
   },
   {
-   "reloj": "Invicta Angel Nacellea 28480 Acero y Dorado",
-   "id": "E-28480",
-   "antes": 45500,
-   "nuevo": 110000,
-   "usd": [
-    39.99,
-    149.99
-   ]
-  },
-  {
-   "reloj": "Invicta Angel Pavine 24666 Dorado y Blanco",
-   "id": "E-24666",
-   "antes": 51000,
-   "nuevo": 100000,
-   "usd": [
-    45.99,
-    129.99
-   ]
-  },
-  {
-   "reloj": "Invicta Wildflower 50390 Dorado y Acero",
-   "id": "E-50390",
-   "antes": 40500,
+   "reloj": "Invicta Wildflower Ferryn 45873 Dorado y Acero",
+   "id": "E-45873",
+   "antes": 43500,
    "nuevo": 90000,
    "usd": [
-    29.99,
+    35.99,
     109.99
    ]
   },
@@ -485,6 +422,16 @@
    ]
   },
   {
+   "reloj": "Invicta Wildflower Princess 69324 Dorado",
+   "id": "E-69324",
+   "antes": 31500,
+   "nuevo": 52000,
+   "usd": [
+    18.99,
+    79.99
+   ]
+  },
+  {
    "reloj": "Invicta S1 Rally Diablo 50604 Acero",
    "id": "E-50604",
    "antes": 40500,
@@ -492,6 +439,16 @@
    "usd": [
     29.99,
     139.99
+   ]
+  },
+  {
+   "reloj": "Invicta S1 Rally Diablo 48441 Dorado",
+   "id": "E-48441",
+   "antes": 34000,
+   "nuevo": 64500,
+   "usd": [
+    28.99,
+    109.99
    ]
   }
  ]
