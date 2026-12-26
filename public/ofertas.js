@@ -1,6 +1,6 @@
 /* TicoTime CR — Ofertas del día. Se actualiza automáticamente. */
 window.OFERTAS = {
-  revisado: "2026-12-25T11:56:00-06:00",
+  revisado: "2026-12-25T18:36:00-06:00",
   items: [
     {"id": "A-B079G3P4DB", "name": "Bulova Marine Star 97B168 Cronógrafo", "cat": "H", "brand": "Bulova", "price": 192500, "antes": 343500, "off": 44, "img": "https://m.media-amazon.com/images/I/81dvG+N1teL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B09VLNRXN5", "name": "Bulova Sutton 98B385", "cat": "H", "brand": "Bulova", "price": 155000, "antes": 271500, "off": 43, "img": "https://m.media-amazon.com/images/I/7116y64Aq-L._AC_SL600_.jpg", "eta": "15 a 20 días"},
@@ -20,8 +20,8 @@ window.OFERTAS = {
     {"id": "A-B0BRQQ4GQ4", "name": "Citizen Eco-Drive Dama", "cat": "D", "brand": "Citizen", "price": 195500, "antes": 244500, "off": 20, "img": "https://m.media-amazon.com/images/I/81dGY9c-OiL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B09ZQ1CV3K", "name": "Citizen Eco-Drive Corso BM7334-58E", "cat": "H", "brand": "Citizen", "price": 207000, "antes": 259500, "off": 20, "img": "https://m.media-amazon.com/images/I/615c8-J9nHL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B0C9VMYG5B", "name": "Citizen Eco-Drive Dama", "cat": "D", "brand": "Citizen", "price": 235500, "antes": 294000, "off": 20, "img": "https://m.media-amazon.com/images/I/7119Id3vlsL._AC_SL600_.jpg", "eta": "15 a 20 días"},
-    {"id": "A-B00YIBYR9C", "name": "Invicta S1 Rally 20109", "cat": "H", "brand": "Invicta", "price": 52500, "antes": 63000, "off": 17, "img": "https://m.media-amazon.com/images/I/71YWu8NEAiL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B0CV2V1CSP", "name": "Invicta Pro Diver PC21J", "cat": "H", "brand": "Invicta", "price": 36500, "antes": 44000, "off": 17, "img": "https://m.media-amazon.com/images/I/713C6w0vtiL._AC_SL600_.jpg", "eta": "15 a 20 días"},
+    {"id": "A-B00YIBYR9C", "name": "Invicta S1 Rally 20109", "cat": "H", "brand": "Invicta", "price": 52500, "antes": 62500, "off": 16, "img": "https://m.media-amazon.com/images/I/71YWu8NEAiL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B07CGCQH55", "name": "Citizen Eco-Drive Dama", "cat": "D", "brand": "Citizen", "price": 237000, "antes": 281500, "off": 16, "img": "https://m.media-amazon.com/images/I/71GFYA+nw7L._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B01GI9Z07Y", "name": "Casio", "cat": "H", "brand": "Casio", "price": 56000, "antes": 66500, "off": 16, "img": "https://m.media-amazon.com/images/I/61ui+Cu-X2L._AC_SL600_.jpg", "eta": "15 a 20 días"}
   ]
