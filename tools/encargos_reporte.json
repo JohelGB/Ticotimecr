@@ -1,185 +1,149 @@
 {
- "fecha": "2026-12-25 12:18",
- "revisados": 260,
- "sin_revisar": 200,
+ "fecha": "2026-12-26 11:18",
+ "revisados": 276,
+ "sin_revisar": 184,
  "subieron": [
   {
-   "reloj": "Bulova Classic 96B015",
-   "antes": 113500,
-   "ahora": 118500
+   "reloj": "G-Shock DW-6900U-1 Clásico",
+   "antes": 83500,
+   "ahora": 86000
   },
   {
-   "reloj": "Bulova Marine Star 96B395 Naranja",
-   "antes": 148000,
-   "ahora": 167500
-  },
-  {
-   "reloj": "Bulova Surveyor 96A345 Automático Blanco",
-   "antes": 189500,
-   "ahora": 192500
-  },
-  {
-   "reloj": "Bulova Racer 98B468 Cronógrafo Verde",
-   "antes": 222000,
-   "ahora": 226000
-  },
-  {
-   "reloj": "G-Shock GD-010GB-1A9 Negro y Dorado",
-   "antes": 88500,
-   "ahora": 96500
-  },
-  {
-   "reloj": "G-Shock GD-010-4 Rojo Naranja",
-   "antes": 90500,
-   "ahora": 91500
-  },
-  {
-   "reloj": "G-Shock DW-5600UBB-1 Negro Mate",
-   "antes": 86000,
+   "reloj": "G-Shock GD-100-1B Negro",
+   "antes": 85500,
    "ahora": 87000
   },
   {
-   "reloj": "G-Shock G-8900A-1 Negro y Azul",
-   "antes": 94500,
-   "ahora": 96500
+   "reloj": "G-Shock GA-100 X-Large",
+   "antes": 83000,
+   "ahora": 93500
   },
   {
-   "reloj": "G-Shock GA-010-2A Verde",
-   "antes": 98000,
-   "ahora": 106000
+   "reloj": "G-Shock GX-56UBB-1 Oversize",
+   "antes": 119000,
+   "ahora": 120500
   },
   {
-   "reloj": "Casio Illuminator W-217H-5A",
-   "antes": 30500,
+   "reloj": "Casio CA-53W Calculadora Vintage",
+   "antes": 35500,
+   "ahora": 36000
+  },
+  {
+   "reloj": "Casio MQ-24 Clásico",
+   "antes": 30000,
+   "ahora": 32000
+  },
+  {
+   "reloj": "Casio LW-204-1B Sport",
+   "antes": 32000,
+   "ahora": 33000
+  },
+  {
+   "reloj": "Casio LTP-V007 Rectangular",
+   "antes": 32000,
+   "ahora": 33000
+  },
+  {
+   "reloj": "Casio LTP-V001GL-9B Dorado",
+   "antes": 31000,
    "ahora": 31500
   },
   {
-   "reloj": "Casio Illuminator A168W-1 Vintage",
-   "antes": 36000,
-   "ahora": 37000
+   "reloj": "Casio LTP-V005D-7B2 Plateado",
+   "antes": 34500,
+   "ahora": 35000
   },
   {
-   "reloj": "Invicta Wildflower Ferryn 45873 Dorado y Acero",
-   "antes": 43500,
-   "ahora": 64500
+   "reloj": "Casio LA680WGA-9 Vintage Dorado",
+   "antes": 58000,
+   "ahora": 59000
   },
   {
-   "reloj": "Invicta BLU Sculvaris 24187 Dorado y Blanco",
-   "antes": 53000,
-   "ahora": 79000
+   "reloj": "G-Shock GA-110AS-5A Oasis Beige",
+   "antes": 121000,
+   "ahora": 122500
   },
   {
-   "reloj": "Casio Duro MDV-106B-1A3 Marlin Verde",
-   "antes": 64000,
-   "ahora": 72500
-  },
-  {
-   "reloj": "Baby-G BG-169U-1C Negro y Rosa",
-   "antes": 81000,
-   "ahora": 82000
-  },
-  {
-   "reloj": "Baby-G BA-110-1A Negro y Dorado",
-   "antes": 84000,
-   "ahora": 106000
-  },
-  {
-   "reloj": "Fossil Nate Negro total",
-   "antes": 89000,
-   "ahora": 89500
-  },
-  {
-   "reloj": "Fossil Grant Negro",
-   "antes": 77500,
-   "ahora": 80500
-  },
-  {
-   "reloj": "Fossil Grant Azul y Gris",
+   "reloj": "Fossil Garrett Plateado y Dorado",
    "antes": 82000,
    "ahora": 86500
   },
   {
-   "reloj": "Fossil Dean Dorado",
-   "antes": 81000,
-   "ahora": 91500
-  },
-  {
-   "reloj": "Fossil The Minimalist Negro total",
-   "antes": 66500,
-   "ahora": 71000
-  },
-  {
-   "reloj": "Fossil Neutra Azul",
-   "antes": 95500,
-   "ahora": 120500
-  },
-  {
-   "reloj": "Fossil Autocross Plateado y Negro",
-   "antes": 86000,
-   "ahora": 103500
-  },
-  {
-   "reloj": "Fossil Grant Blanco",
-   "antes": 77500,
-   "ahora": 80500
+   "reloj": "Fossil Blue Dive Negro",
+   "antes": 85500,
+   "ahora": 99000
   }
  ],
  "bajaron": [
   {
-   "reloj": "Bulova Classic 96B261 Gris Romano",
-   "antes": 133000,
-   "ahora": 131500
+   "reloj": "Casio W-96H Clásico Sport",
+   "antes": 31000,
+   "ahora": 25500
   },
   {
-   "reloj": "Bulova Marine Star 96B382 Negro",
-   "antes": 159000,
-   "ahora": 155500
+   "reloj": "Casio MTP-V001D-7B Plateado",
+   "antes": 34500,
+   "ahora": 33500
   },
   {
-   "reloj": "Bulova Surveyor 96B429 Automático Verde",
-   "antes": 192500,
-   "ahora": 183000
+   "reloj": "Casio TRT-110H Mud Resist",
+   "antes": 45500,
+   "ahora": 41000
   },
   {
-   "reloj": "Casio Illuminator AE-1600H-8B Gris",
-   "antes": 40500,
-   "ahora": 38000
+   "reloj": "Casio LWS-1200H Deportivo",
+   "antes": 33000,
+   "ahora": 32500
   },
   {
-   "reloj": "Casio Duro MDV-106DD-1A3 Marlin Verde Acero",
-   "antes": 78500,
-   "ahora": 76000
+   "reloj": "Casio A700W Vintage Ultra Delgado",
+   "antes": 40000,
+   "ahora": 37000
   },
   {
-   "reloj": "Fossil Coachman Negro",
-   "antes": 78500,
-   "ahora": 77500
+   "reloj": "Casio LTP-V002G-7B Dorado",
+   "antes": 41500,
+   "ahora": 41000
   },
   {
-   "reloj": "Fossil Neutra Crema",
-   "antes": 79000,
-   "ahora": 72000
+   "reloj": "Casio LA670WES-7A Vintage",
+   "antes": 60000,
+   "ahora": 59000
+  },
+  {
+   "reloj": "G-Shock GM-5600YRA-8 Metal Plateado",
+   "antes": 168000,
+   "ahora": 133000
+  },
+  {
+   "reloj": "Fossil Carraway Rectangular Dorado",
+   "antes": 89000,
+   "ahora": 75500
+  },
+  {
+   "reloj": "Fossil Sport Tourer Crema",
+   "antes": 91500,
+   "ahora": 75000
+  },
+  {
+   "reloj": "Fossil Campbell Verde y Dorado",
+   "antes": 97500,
+   "ahora": 83500
   }
  ],
  "agotados": [
-  "Invicta Wildflower Veylise 48229 Dorado y Acero",
-  "Invicta Angel Luvienne 50626 Oro rosa",
-  "Invicta S1 Rally Diablo 50606 Dorado",
-  "Invicta Celestial Caelestis 48562 Blanco y Dorado",
-  "Invicta Specialty Vector Field 6621 Acero",
-  "G-Shock GA-2100-1A1 CasiOak Negro",
-  "G-Shock GA-2100GB-1A CasiOak Negro y Dorado",
-  "G-Shock GA-2100-7A CasiOak Blanco",
-  "Casio Duro MDV-106B-1A1 Marlin Negro y Azul \\",
-  "Casio Duro MDV-106DD-1A2 Marlin \\",
-  "Casio Duro MDV-107D-1A2 Negro Acero",
-  "Casio Duro Mini MDV-10D-1A2 Acero",
-  "Baby-G BG-169CH-9 Cherry Amarillo",
-  "Baby-G +Plus BGD-10L-7 Blanco"
+  "Caterpillar Big Twist YW141",
+  "Caterpillar Navigo Chrono",
+  "Invicta Celestial Framatra 70251 Plateado",
+  "Invicta Speedway Facetio 49089 Oro rosa",
+  "Invicta Speedway Torvane 18257 Dorado",
+  "Invicta Vintage Elogia 46862 Dorado",
+  "Invicta Specialty Fortitude 37147 Acero y Dorado",
+  "Invicta Celestial Langdon 69245 Dorado"
  ],
  "volvieron": [
-  "Invicta Speedway Accelix 50680 Blanco",
-  "Invicta Speedway Finish Line 34160 Acero y Dorado"
+  "G-Shock GA-110AS-5A Oasis Beige",
+  "G-Shock GA-B2100FC-3A Verde"
  ],
  "a_revisar": [
   {
@@ -206,10 +170,100 @@
    "reloj": "Invicta Angel Flabell 44277 Negro",
    "id": "E-44277",
    "antes": 40000,
-   "nuevo": 90000,
+   "nuevo": 64500,
    "usd": [
     28.99,
     109.99
+   ]
+  },
+  {
+   "reloj": "Invicta Angel Pixie 49073 Acero",
+   "id": "E-49073",
+   "antes": 33500,
+   "nuevo": 58000,
+   "usd": [
+    25.99,
+    99.99
+   ]
+  },
+  {
+   "reloj": "Invicta Angel Luvienne 50625 Dorado y Acero",
+   "id": "E-50625",
+   "antes": 42000,
+   "nuevo": 105000,
+   "usd": [
+    32.99,
+    139.99
+   ]
+  },
+  {
+   "reloj": "Invicta Speedway Lustrine 49129 Dorado y Acero",
+   "id": "E-49129",
+   "antes": 43500,
+   "nuevo": 81000,
+   "usd": [
+    35.99,
+    99.99
+   ]
+  },
+  {
+   "reloj": "Invicta Angel Nacellea 28479 Acero",
+   "id": "E-28479",
+   "antes": 43500,
+   "nuevo": 110000,
+   "usd": [
+    35.99,
+    149.99
+   ]
+  },
+  {
+   "reloj": "Invicta Angel Luvienne 50624 Dorado",
+   "id": "E-50624",
+   "antes": 43500,
+   "nuevo": 105000,
+   "usd": [
+    35.99,
+    139.99
+   ]
+  },
+  {
+   "reloj": "Invicta Mayamar Vandora 49476 Acero",
+   "id": "E-49476",
+   "antes": 43500,
+   "nuevo": 119500,
+   "usd": [
+    35.99,
+    169.99
+   ]
+  },
+  {
+   "reloj": "Invicta Celestial Oculust 48563 Blanco y Acero",
+   "id": "E-48563",
+   "antes": 40500,
+   "nuevo": 119500,
+   "usd": [
+    29.99,
+    169.99
+   ]
+  },
+  {
+   "reloj": "Invicta Angel Luvora 49842 Acero",
+   "id": "E-49842",
+   "antes": 45500,
+   "nuevo": 100000,
+   "usd": [
+    39.99,
+    129.99
+   ]
+  },
+  {
+   "reloj": "Invicta Angel Velaray 21384 Dorado",
+   "id": "E-21384",
+   "antes": 45500,
+   "nuevo": 100000,
+   "usd": [
+    39.99,
+    129.99
    ]
   },
   {
@@ -220,16 +274,6 @@
    "usd": [
     22.99,
     99.99
-   ]
-  },
-  {
-   "reloj": "Invicta Akula Vellumia 50692 Negro",
-   "id": "E-50692",
-   "antes": 38500,
-   "nuevo": 90000,
-   "usd": [
-    25.99,
-    109.99
    ]
   },
   {
@@ -249,6 +293,16 @@
    "nuevo": 81000,
    "usd": [
     13.99,
+    99.99
+   ]
+  },
+  {
+   "reloj": "Invicta Pro Diver Aurenova 50957 Acero",
+   "id": "E-50957",
+   "antes": 40000,
+   "nuevo": 81000,
+   "usd": [
+    28.99,
     99.99
    ]
   },
@@ -273,20 +327,10 @@
    ]
   },
   {
-   "reloj": "Invicta Celestial Caelis 50194 Acero",
-   "id": "E-50194",
-   "antes": 40500,
-   "nuevo": 100000,
-   "usd": [
-    29.99,
-    129.99
-   ]
-  },
-  {
    "reloj": "Invicta Speedway Accelix 50680 Blanco",
    "id": "E-50680",
    "antes": 43500,
-   "nuevo": 73000,
+   "nuevo": 105000,
    "usd": [
     35.99,
     139.99
@@ -306,7 +350,7 @@
    "reloj": "Invicta Speedway Exoprix 51033 Verde",
    "id": "E-51033",
    "antes": 51000,
-   "nuevo": 129500,
+   "nuevo": 92000,
    "usd": [
     45.99,
     189.99
@@ -323,20 +367,10 @@
    ]
   },
   {
-   "reloj": "Invicta Speedway Vectus 49841 Negro",
-   "id": "E-49841",
-   "antes": 53000,
-   "nuevo": 129500,
-   "usd": [
-    49.99,
-    189.99
-   ]
-  },
-  {
    "reloj": "Invicta Speedway Finish Line 34159 Acero",
    "id": "E-34159",
    "antes": 56000,
-   "nuevo": 147500,
+   "nuevo": 98000,
    "usd": [
     55.99,
     209.99
@@ -513,6 +547,36 @@
    ]
   },
   {
+   "reloj": "Invicta Bolt Ace 25519 Acero y Dorado",
+   "id": "E-25519",
+   "antes": 71000,
+   "nuevo": 152500,
+   "usd": [
+    79.99,
+    219.99
+   ]
+  },
+  {
+   "reloj": "Invicta Diver Meridian 69237 Dorado y Acero",
+   "id": "E-69237",
+   "antes": 52000,
+   "nuevo": 144500,
+   "usd": [
+    79.99,
+    339.99
+   ]
+  },
+  {
+   "reloj": "Invicta Cuadro Dexia 50358 Dorado",
+   "id": "E-50358",
+   "antes": 40500,
+   "nuevo": 119500,
+   "usd": [
+    29.99,
+    169.99
+   ]
+  },
+  {
    "reloj": "Invicta Angel Ephemera 50110 Dorado y Acero",
    "id": "E-50110",
    "antes": 40500,
@@ -520,16 +584,6 @@
    "usd": [
     29.99,
     119.99
-   ]
-  },
-  {
-   "reloj": "Invicta Bolt Glintara 50396 Dorado",
-   "id": "E-50396",
-   "antes": 43500,
-   "nuevo": 110000,
-   "usd": [
-    35.99,
-    149.99
    ]
   },
   {
@@ -613,20 +667,20 @@
    ]
   },
   {
-   "reloj": "Invicta Angel Neomura 36058 Dorado",
-   "id": "E-36058",
-   "antes": 44500,
-   "nuevo": 100000,
+   "reloj": "Invicta Wildflower Princess 69324 Dorado",
+   "id": "E-69324",
+   "antes": 31500,
+   "nuevo": 52000,
    "usd": [
-    37.99,
-    129.99
+    18.99,
+    79.99
    ]
   },
   {
    "reloj": "Invicta S1 Rally Diablo 50604 Acero",
    "id": "E-50604",
    "antes": 40500,
-   "nuevo": 73000,
+   "nuevo": 105000,
    "usd": [
     29.99,
     139.99
@@ -650,16 +704,6 @@
    "usd": [
     28.99,
     109.99
-   ]
-  },
-  {
-   "reloj": "Fossil Townsman Automático Esqueleto",
-   "id": "A-B01487C7CO",
-   "antes": 100500,
-   "nuevo": 162500,
-   "usd": [
-    154.35,
-    280.0
    ]
   }
  ]
