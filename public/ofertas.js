@@ -1,6 +1,6 @@
 /* TicoTime CR — Ofertas del día. Se actualiza automáticamente. */
 window.OFERTAS = {
-  revisado: "2026-12-27T11:31:00-06:00",
+  revisado: "2026-12-27T15:36:00-06:00",
   items: [
     {"id": "A-B079G3P4DB", "name": "Bulova Marine Star 97B168 Cronógrafo", "cat": "H", "brand": "Bulova", "price": 192500, "antes": 343500, "off": 44, "img": "https://m.media-amazon.com/images/I/81dvG+N1teL._AC_SL600_.jpg", "eta": "15 a 20 días"},
     {"id": "A-B09VLNRXN5", "name": "Bulova Sutton 98B385", "cat": "H", "brand": "Bulova", "price": 152000, "antes": 271500, "off": 44, "img": "https://m.media-amazon.com/images/I/7116y64Aq-L._AC_SL600_.jpg", "eta": "15 a 20 días"},
